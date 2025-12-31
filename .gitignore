@@ -1,8 +1,4 @@
-output/
 Options_data_2023.csv
+output/
 .venv/
 __pycache__/
-output/
-Options_data_2023.csv
-__pycache__/
-.venv/
